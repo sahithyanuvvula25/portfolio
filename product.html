@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Product Listing</title>
+
+    <link rel="stylesheet" href="product.css">
+
+    <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+</head>
+
+<body>
+
+<header>
+
+    <h1>💻 Laptop Store</h1>
+
+</header>
+
+<section class="filters">
+
+    <select id="companyFilter">
+
+        <option value="all">All Companies</option>
+
+        <option value="HP">HP</option>
+
+        <option value="Dell">Dell</option>
+
+        <option value="Lenovo">Lenovo</option>
+
+        <option value="ASUS">ASUS</option>
+
+        <option value="Acer">Acer</option>
+
+    </select>
+
+    <select id="processorFilter">
+
+        <option value="all">All Processors</option>
+
+        <option value="i3">Intel i3</option>
+
+        <option value="i5">Intel i5</option>
+
+        <option value="i7">Intel i7</option>
+
+    </select>
+
+    <select id="storageFilter">
+
+        <option value="all">All Storage</option>
+
+        <option value="256">256 GB</option>
+
+        <option value="512">512 GB</option>
+
+        <option value="1TB">1 TB</option>
+
+    </select>
+
+    <select id="sortFilter">
+
+        <option value="default">Sort By</option>
+
+        <option value="low">Price: Low to High</option>
+
+        <option value="high">Price: High to Low</option>
+
+        <option value="rating">Highest Rating</option>
+
+    </select>
+
+</section>
+
+<section id="products" class="product-container">
+
+</section>
+
+<script src="product.js"></script>
+
+</body>
+
+</html>
